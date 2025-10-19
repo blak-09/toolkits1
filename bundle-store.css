@@ -1,0 +1,402 @@
+/* Bundle Store Specific Styles */
+
+.bundle-hero {
+    padding: 8rem 2rem 4rem;
+    background: var(--primary-bg);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.bundle-hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.bundle-hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.bundle-hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    margin-bottom: 3rem;
+}
+
+/* Savings Banner */
+.savings-banner {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.savings-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem 2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.savings-item:hover {
+    border-color: var(--accent-blue);
+    transform: translateY(-5px);
+}
+
+.savings-icon {
+    font-size: 2.5rem;
+}
+
+.savings-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent-green);
+}
+
+.savings-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Bundles Section */
+.bundles-section {
+    padding: 4rem 2rem;
+    background: var(--secondary-bg);
+}
+
+.bundles-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Billing Toggle */
+.billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.billing-label {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.save-badge {
+    padding: 0.25rem 0.75rem;
+    background: var(--accent-green);
+    color: #000;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-left: 0.5rem;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-color);
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+    background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-green) 100%);
+}
+
+input:checked + .toggle-slider:before {
+    transform: translateX(26px);
+}
+
+/* Bundle Cards Grid */
+.bundle-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.bundle-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.bundle-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-blue);
+    box-shadow: 0 20px 40px rgba(0, 217, 255, 0.2);
+}
+
+.bundle-card.featured {
+    border-color: var(--accent-green);
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.05) 0%, rgba(0, 217, 255, 0.05) 100%);
+}
+
+.bundle-card.enterprise {
+    border-color: var(--accent-blue);
+}
+
+.featured-badge,
+.enterprise-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem 1.5rem;
+    background: linear-gradient(135deg, var(--accent-green) 0%, var(--accent-blue) 100%);
+    color: #000;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.enterprise-badge {
+    background: linear-gradient(135deg, var(--accent-blue) 0%, #8b5cf6 100%);
+    color: #fff;
+}
+
+.bundle-card-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.bundle-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.bundle-card-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.bundle-card-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Bundle Pricing */
+.bundle-pricing {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.price-wrapper {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.price-currency {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.price-amount {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--accent-green);
+    line-height: 1;
+}
+
+.price-period {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-left: 0.5rem;
+}
+
+.price-text {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent-green);
+}
+
+.price-original {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.savings-percentage {
+    display: inline-block;
+    padding: 0.25rem 1rem;
+    background: rgba(0, 255, 136, 0.1);
+    border: 1px solid var(--accent-green);
+    border-radius: 20px;
+    color: var(--accent-green);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Bundle Features List */
+.bundle-features-list {
+    flex: 1;
+    margin-bottom: 2rem;
+}
+
+.bundle-features-list h4 {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.bundle-features-list ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.bundle-features-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.check-icon {
+    color: var(--accent-green);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Bundle Select Button */
+.btn-bundle-select {
+    width: 100%;
+    padding: 1rem 2rem;
+    background: var(--card-bg);
+    border: 2px solid var(--accent-blue);
+    border-radius: 10px;
+    color: var(--accent-blue);
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-bundle-select:hover {
+    background: var(--accent-blue);
+    color: #000;
+    transform: scale(1.02);
+}
+
+.btn-bundle-select.primary {
+    background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-green) 100%);
+    color: #000;
+    border: none;
+}
+
+.btn-bundle-select.primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .bundle-cards-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .bundle-hero {
+        padding: 6rem 1rem 3rem;
+    }
+
+    .bundle-hero-title {
+        font-size: 2.5rem;
+    }
+
+    .bundle-hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .savings-banner {
+        gap: 1rem;
+    }
+
+    .savings-item {
+        padding: 1rem 1.5rem;
+    }
+
+    .bundles-section {
+        padding: 3rem 1rem;
+    }
+
+    .bundle-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price-amount {
+        font-size: 2.5rem;
+    }
+}

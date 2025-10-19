@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Hub - TaskNext Add-on</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="knowledge-hub.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect width="24" height="24" rx="6" fill="#00D9FF"/>
+                        <path d="M12 6L12 18M6 12L18 12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">TaskNext Add-on</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="tool-finder.html" class="nav-link">Tool Finder</a></li>
+                <li><a href="bundle-store.html" class="nav-link">Bundle Store</a></li>
+                <li><a href="playground.html" class="nav-link">Playground</a></li>
+                <li><a href="knowledge-hub.html" class="nav-link active">Knowledge Hub</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="signin.html" class="btn-signin">Sign In</a>
+                <a href="signup.html" class="btn-getstarted">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Knowledge Hub Hero -->
+    <section class="knowledge-hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="knowledge-hero-container">
+            <h1 class="knowledge-hero-title">
+                <span class="highlight">Knowledge Hub</span>
+            </h1>
+            <p class="knowledge-hero-subtitle">
+                Learn, master, and stay updated with the latest in AI tools and technology
+            </p>
+            
+            <!-- Search Bar -->
+            <div class="knowledge-search-bar">
+                <svg class="search-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                </svg>
+                <input type="text" id="knowledgeSearch" class="knowledge-search-input" placeholder="Search tutorials, guides, articles...">
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Categories -->
+    <section class="content-categories">
+        <div class="knowledge-container">
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All Content</button>
+                <button class="filter-btn" data-filter="tutorials">Tutorials</button>
+                <button class="filter-btn" data-filter="guides">Guides</button>
+                <button class="filter-btn" data-filter="articles">Articles</button>
+                <button class="filter-btn" data-filter="videos">Videos</button>
+                <button class="filter-btn" data-filter="case-studies">Case Studies</button>
+            </div>
+
+            <!-- Featured Content -->
+            <div class="featured-section">
+                <h2 class="section-title">Featured Content</h2>
+                <div class="featured-grid" id="featuredContent">
+                    <!-- Featured content will be dynamically loaded -->
+                </div>
+            </div>
+
+            <!-- Latest Content -->
+            <div class="latest-section">
+                <div class="section-header-row">
+                    <h2 class="section-title">Latest Resources</h2>
+                    <select id="sortSelect" class="sort-dropdown">
+                        <option value="newest">Newest First</option>
+                        <option value="popular">Most Popular</option>
+                        <option value="trending">Trending</option>
+                    </select>
+                </div>
+                <div class="content-grid" id="contentGrid">
+                    <!-- Content will be dynamically loaded -->
+                </div>
+            </div>
+
+            <!-- Learning Paths -->
+            <div class="learning-paths-section">
+                <h2 class="section-title">Learning Paths</h2>
+                <p class="section-subtitle">Structured courses to master AI tools from beginner to expert</p>
+                <div class="learning-paths-grid" id="learningPaths">
+                    <!-- Learning paths will be dynamically loaded -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Stay Updated</h2>
+                <p class="newsletter-subtitle">Get the latest AI tools news, tutorials, and insights delivered to your inbox</p>
+                <div class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email">
+                    <button class="btn-newsletter">Subscribe</button>
+                </div>
+                <p class="newsletter-note">Join 50,000+ subscribers. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TaskNext Add-on</h3>
+                    <p>Navigate AI with Confidence</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 TaskNext Add-on. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="knowledge-hub.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Playground - TaskNext Add-on</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="playground.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect width="24" height="24" rx="6" fill="#00D9FF"/>
+                        <path d="M12 6L12 18M6 12L18 12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">TaskNext Add-on</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="tool-finder.html" class="nav-link">Tool Finder</a></li>
+                <li><a href="bundle-store.html" class="nav-link">Bundle Store</a></li>
+                <li><a href="playground.html" class="nav-link active">Playground</a></li>
+                <li><a href="knowledge-hub.html" class="nav-link">Knowledge Hub</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="signin.html" class="btn-signin">Sign In</a>
+                <a href="signup.html" class="btn-getstarted">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Playground Hero -->
+    <section class="playground-hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="playground-hero-container">
+            <h1 class="playground-hero-title">
+                AI <span class="highlight">Playground</span>
+            </h1>
+            <p class="playground-hero-subtitle">
+                Test and experiment with AI tools in real-time. Try before you buy!
+            </p>
+            
+            <!-- Quick Stats -->
+            <div class="playground-stats">
+                <div class="stat-item">
+                    <span class="stat-value">15+</span>
+                    <span class="stat-label">Interactive Demos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">Free</span>
+                    <span class="stat-label">No Credit Card</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">Live</span>
+                    <span class="stat-label">Real-time Results</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playground Categories -->
+    <section class="playground-categories">
+        <div class="playground-container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/>
+                    </svg>
+                    All Tools
+                </button>
+                <button class="category-tab" data-category="text">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6z"/>
+                    </svg>
+                    Text AI
+                </button>
+                <button class="category-tab" data-category="image">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/>
+                    </svg>
+                    Image AI
+                </button>
+                <button class="category-tab" data-category="code">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+                    </svg>
+                    Code AI
+                </button>
+                <button class="category-tab" data-category="audio">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 3v9.28c-.47-.17-.97-.28-1.5-.28C8.01 12 6 14.01 6 16.5S8.01 21 10.5 21c2.31 0 4.2-1.75 4.45-4H15V6h4V3h-7z"/>
+                    </svg>
+                    Audio AI
+                </button>
+            </div>
+
+            <!-- Playground Demos Grid -->
+            <div class="playground-demos-grid" id="playgroundDemos">
+                <!-- Demos will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Modal -->
+    <div id="demoModal" class="demo-modal">
+        <div class="demo-modal-content">
+            <button class="demo-modal-close" id="closeDemoModal">&times;</button>
+            <div class="demo-modal-header">
+                <h2 id="demoTitle">AI Demo</h2>
+                <p id="demoDescription">Try this AI tool</p>
+            </div>
+            <div class="demo-modal-body" id="demoBody">
+                <!-- Dynamic demo content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TaskNext Add-on</h3>
+                    <p>Navigate AI with Confidence</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 TaskNext Add-on. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="playground.js"></script>
+</body>
+</html>

@@ -1,0 +1,1417 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskNext-Navigate AI with Confidence</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect width="24" height="24" rx="6" fill="#00D9FF" />
+                        <path d="M12 6L12 18M6 12L18 12" stroke="#000" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+                <span class="logo-text">TaskNext</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="tool-finder.html" class="nav-link">Tool Finder</a></li>
+                <li class="nav-item"><a href="bundle-store.html" class="nav-link">Bundle Store</a></li>
+                <li class="nav-item"><a href="playground.html" class="nav-link">Playground</a></li>
+                <li class="nav-item"><a href="knowledge-hub.html" class="nav-link">Knowledge Hub</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="signin.html" class="btn-signin">Sign In</a>
+                <a href="signup.html" class="btn-getstarted">Get Started</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-container">
+            <h1 class="hero-title">
+                Navigate AI with <span class="highlight">Confidence</span>
+            </h1>
+            <p class="hero-subtitle">
+                Your intelligent AI tool companion. From discovery to mastery, we<br>
+                guide you through the overwhelming landscape of AI solutions.
+            </p>
+
+            <div class="search-container">
+                <input type="text" class="search-input" id="mainSearch"
+                    placeholder="Ask me: 'AI tools for my startup' or 'Best image generators'">
+                <button class="search-button" id="mainSearchBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="category-tags">
+                <span class="tag" data-category="all">All Tools</span>
+                <span class="tag" data-category="design">Design</span>
+                <span class="tag" data-category="coding">Coding</span>
+                <span class="tag" data-category="writing">Writing</span>
+                <span class="tag" data-category="productivity">Productivity</span>
+                <span class="tag" data-category="video">Video</span>
+                <span class="tag" data-category="analytics">Analytics</span>
+            </div>
+
+            <div class="hero-buttons">
+                <button class="btn-primary" id="exploreToolsBtn">Explore AI Tools</button>
+                <button class="btn-secondary" id="getRecommendationsBtn">Get Personalized Recommendations</button>
+            </div>
+
+            <!-- Advanced Filters -->
+            <div class="advanced-filters" id="advancedFilters" style="display: none;">
+                <div class="filter-group">
+                    <label>Price Range:</label>
+                    <select id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="free">Free</option>
+                        <option value="0-20">$0 - $20/month</option>
+                        <option value="20-50">$20 - $50/month</option>
+                        <option value="50+">$50+/month</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Rating:</label>
+                    <select id="ratingFilter">
+                        <option value="all">All Ratings</option>
+                        <option value="4.5+">4.5+ Stars</option>
+                        <option value="4.0+">4.0+ Stars</option>
+                        <option value="3.5+">3.5+ Stars</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Features:</label>
+                    <select id="featureFilter">
+                        <option value="all">All Features</option>
+                        <option value="api">API Access</option>
+                        <option value="team">Team Collaboration</option>
+                        <option value="integration">Integrations</option>
+                    </select>
+                </div>
+                <button class="btn-apply-filters" id="applyFilters">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending AI Tools Section -->
+    <section class="trending-section">
+        <div class="section-container">
+            <h2 class="section-title">Trending AI Tools</h2>
+            <p class="section-subtitle">Discover what's popular and emerging in the AI landscape</p>
+
+            <div class="trending-categories">
+                <div class="category-card">
+                    <div class="category-header">
+                        <div class="category-icon star">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="category-title">Most Popular</h3>
+                            <p class="category-desc">Top-rated tools</p>
+                        </div>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item">
+                            <span class="tool-name">ChatGPT</span>
+                            <span class="tool-growth positive">↗ 15%</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">Midjourney</span>
+                            <span class="tool-growth positive">↗ 12%</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">Claude</span>
+                            <span class="tool-growth positive">↗ 8%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-header">
+                        <div class="category-icon rising">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="category-title">Rising Stars</h3>
+                            <p class="category-desc">Emerging tools</p>
+                        </div>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item">
+                            <span class="tool-name">Perplexity AI</span>
+                            <span class="tool-growth positive">↗ 45%</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">Runway ML</span>
+                            <span class="tool-growth positive">↗ 38%</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">Anthropic</span>
+                            <span class="tool-growth positive">↗ 32%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-header">
+                        <div class="category-icon value">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M9 12l2 2 4-4" stroke="#000" stroke-width="2" fill="none" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="category-title">Best Value</h3>
+                            <p class="category-desc">ROI champions</p>
+                        </div>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item">
+                            <span class="tool-name">Notion AI</span>
+                            <span class="tool-rating">4.8 ★</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">Canva AI</span>
+                            <span class="tool-rating">4.7 ★</span>
+                        </div>
+                        <div class="tool-item">
+                            <span class="tool-name">Grammarly</span>
+                            <span class="tool-rating">4.6 ★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Tool Cards -->
+            <div class="tool-cards">
+                <div class="tool-card">
+                    <div class="tool-card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="tool-card-overlay">AI</div>
+                    </div>
+                    <div class="tool-card-content">
+                        <h3 class="tool-card-title">GPT-4 Turbo</h3>
+                        <p class="tool-card-desc">Advanced language model for complex reasoning and creative tasks</p>
+                        <div class="tool-card-footer">
+                            <span class="tool-price">$20/month</span>
+                            <span class="tool-rating-badge">4.9 ★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card-image" style="background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%);">
+                        <div class="tool-card-overlay">AI</div>
+                    </div>
+                    <div class="tool-card-content">
+                        <h3 class="tool-card-title">DALL-E 3</h3>
+                        <p class="tool-card-desc">Create stunning images from text descriptions with advanced AI</p>
+                        <div class="tool-card-footer">
+                            <span class="tool-price">$15/month</span>
+                            <span class="tool-rating-badge">4.7 ★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="tool-card-overlay">404</div>
+                    </div>
+                    <div class="tool-card-content">
+                        <h3 class="tool-card-title">Claude 3</h3>
+                        <p class="tool-card-desc">Intelligent assistant for analysis, writing, and complex reasoning</p>
+                        <div class="tool-card-footer">
+                            <span class="tool-price">$18/month</span>
+                            <span class="tool-rating-badge">4.8 ★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="tool-card-overlay">ML</div>
+                    </div>
+                    <div class="tool-card-content">
+                        <h3 class="tool-card-title">Runway ML</h3>
+                        <p class="tool-card-desc">Generate and edit videos using cutting-edge AI technology</p>
+                        <div class="tool-card-footer">
+                            <span class="tool-price">$25/month</span>
+                            <span class="tool-rating-badge">4.6 ★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Section -->
+    <section class="personalized-section">
+        <div class="section-container">
+            <h2 class="section-title">Personalized for You</h2>
+            <p class="section-subtitle">AI-powered recommendations based on your needs and preferences</p>
+
+            <div class="personalized-grid">
+                <div class="personalized-left">
+                    <div class="feature-card">
+                        <div class="feature-icon smart">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M9 12l2 2 4-4" stroke="#000" stroke-width="2" fill="none" />
+                            </svg>
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">Smart Matching</h3>
+                            <p class="feature-desc">Our AI analyzes your workflow, budget, and goals to recommend the
+                                perfect tools for your specific needs.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon learning">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" stroke="#000" stroke-width="2" fill="none" />
+                            </svg>
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">Continuous Learning</h3>
+                            <p class="feature-desc">The more you use TaskNext, the better our recommendations become. We
+                                learn from your preferences and usage patterns.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon optimization">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">Bundle Optimization</h3>
+                            <p class="feature-desc">Get curated tool bundles that work seamlessly together, saving you
+                                time and money while maximizing productivity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="personalized-right">
+                    <div class="recommendation-card">
+                        <h3 class="recommendation-title">Your AI Toolkit Recommendation</h3>
+
+                        <div class="bundle-header">
+                            <div class="bundle-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="bundle-name">Content Creator Bundle</h4>
+                                <p class="bundle-desc">Perfect for your workflow</p>
+                            </div>
+                            <span class="match-badge">95% Match</span>
+                        </div>
+
+                        <div class="bundle-tools">
+                            <div class="bundle-tool">
+                                <div class="bundle-tool-info">
+                                    <span class="bundle-tool-category">Writing</span>
+                                    <span class="bundle-tool-name">GPT-4</span>
+                                </div>
+                            </div>
+                            <div class="bundle-tool">
+                                <div class="bundle-tool-info">
+                                    <span class="bundle-tool-category">Design</span>
+                                    <span class="bundle-tool-name">Midjourney</span>
+                                </div>
+                            </div>
+                            <div class="bundle-tool">
+                                <div class="bundle-tool-info">
+                                    <span class="bundle-tool-category">Video</span>
+                                    <span class="bundle-tool-name">Runway ML</span>
+                                </div>
+                            </div>
+                            <div class="bundle-tool">
+                                <div class="bundle-tool-info">
+                                    <span class="bundle-tool-category">Analytics</span>
+                                    <span class="bundle-tool-name">Claude 3</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="bundle-savings">Save 30% with this bundle</p>
+                        <button class="btn-bundle">View Bundle Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Features Section -->
+    <section class="ai-features-section" id="ai-features">
+        <div class="section-container">
+            <h2 class="section-title">Best AI Tools & Features</h2>
+            <p class="section-subtitle">Discover the most powerful AI tools recommended by industry experts</p>
+
+            <!-- Featured Tools Grid -->
+            <div class="featured-tools-grid">
+                <!-- ChatGPT -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #10a37f 0%, #1a7f64 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Most Popular</div>
+                    </div>
+                    <h3 class="feature-tool-name">ChatGPT</h3>
+                    <p class="feature-tool-category">Conversational AI</p>
+                    <p class="feature-tool-desc">Advanced language model for natural conversations, content creation,
+                        coding assistance, and problem-solving.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✨</span>
+                            <span>Natural language understanding</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">💻</span>
+                            <span>Code generation & debugging</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📝</span>
+                            <span>Content writing & editing</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🔍</span>
+                            <span>Research & analysis</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">Free - $20/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- Midjourney -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H3V5h18v14zM5 10h5v7H5zm7-5h7v3h-7zm0 4h7v8h-7z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Creative</div>
+                    </div>
+                    <h3 class="feature-tool-name">Midjourney</h3>
+                    <p class="feature-tool-category">AI Image Generation</p>
+                    <p class="feature-tool-desc">Create stunning, high-quality images from text descriptions with
+                        advanced AI art generation.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🎨</span>
+                            <span>Photorealistic images</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🖼️</span>
+                            <span>Artistic style variations</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">⚡</span>
+                            <span>Fast generation speed</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎭</span>
+                            <span>Multiple aspect ratios</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">$10 - $60/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- GitHub Copilot -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #238636 0%, #1a6b2e 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02.8-.22 1.65-.33 2.5-.33.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48C19.14 20.16 22 16.42 22 12c0-5.52-4.48-10-10-10z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Developer</div>
+                    </div>
+                    <h3 class="feature-tool-name">GitHub Copilot</h3>
+                    <p class="feature-tool-category">AI Code Assistant</p>
+                    <p class="feature-tool-desc">Your AI pair programmer that suggests code and entire functions in
+                        real-time within your IDE.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🚀</span>
+                            <span>Real-time code suggestions</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🔧</span>
+                            <span>Multi-language support</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📚</span>
+                            <span>Context-aware completions</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎯</span>
+                            <span>Function generation</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">$10/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- Claude -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #d97757 0%, #c96543 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5zm0 18c-3.86 0-7-3.14-7-7s3.14-7 7-7 7 3.14 7 7-3.14 7-7 7z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Reliable</div>
+                    </div>
+                    <h3 class="feature-tool-name">Claude</h3>
+                    <p class="feature-tool-category">AI Assistant</p>
+                    <p class="feature-tool-desc">Anthropic's AI assistant focused on being helpful, harmless, and honest
+                        with advanced reasoning.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🧠</span>
+                            <span>Advanced reasoning</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📄</span>
+                            <span>Long document analysis</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🔒</span>
+                            <span>Safe & ethical AI</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">💡</span>
+                            <span>Creative problem solving</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">Free - $20/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- Notion AI -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #000000 0%, #2d2d2d 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 10h2v7H7zm4-3h2v10h-2zm4 6h2v4h-2z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Productivity</div>
+                    </div>
+                    <h3 class="feature-tool-name">Notion AI</h3>
+                    <p class="feature-tool-category">Workspace AI</p>
+                    <p class="feature-tool-desc">Integrated AI assistant for your workspace to write, brainstorm, and
+                        organize information efficiently.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">📋</span>
+                            <span>Smart note-taking</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✍️</span>
+                            <span>Auto-summarization</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🔄</span>
+                            <span>Content transformation</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎯</span>
+                            <span>Task automation</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">$10/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- Runway ML -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Video AI</div>
+                    </div>
+                    <h3 class="feature-tool-name">Runway ML</h3>
+                    <p class="feature-tool-category">AI Video Editing</p>
+                    <p class="feature-tool-desc">Next-generation video editing with AI-powered tools for creators and
+                        filmmakers.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🎬</span>
+                            <span>Text-to-video generation</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✂️</span>
+                            <span>Smart video editing</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎭</span>
+                            <span>Background removal</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🌟</span>
+                            <span>Motion tracking</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">Free - $95/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- ElevenLabs -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Audio AI</div>
+                    </div>
+                    <h3 class="feature-tool-name">ElevenLabs</h3>
+                    <p class="feature-tool-category">AI Voice Synthesis</p>
+                    <p class="feature-tool-desc">Create realistic AI voices and speech synthesis with emotional depth
+                        and natural intonation.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🎙️</span>
+                            <span>Natural voice cloning</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🌍</span>
+                            <span>Multi-language support</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎭</span>
+                            <span>Emotion control</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">⚡</span>
+                            <span>Real-time generation</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">Free - $99/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- Jasper AI -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 15h8v2H8v-2zm0-4h8v2H8v-2zm0-4h5v2H8V7z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Marketing</div>
+                    </div>
+                    <h3 class="feature-tool-name">Jasper AI</h3>
+                    <p class="feature-tool-category">AI Content Writer</p>
+                    <p class="feature-tool-desc">AI-powered content creation platform for marketing copy, blog posts,
+                        and social media content.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">📱</span>
+                            <span>Social media posts</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📧</span>
+                            <span>Email campaigns</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📰</span>
+                            <span>Blog article writing</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎯</span>
+                            <span>SEO optimization</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">$39 - $125/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- Grammarly -->
+                <div class="feature-tool-card">
+                    <div class="feature-tool-header">
+                        <div class="feature-tool-icon"
+                            style="background: linear-gradient(135deg, #15c39a 0%, #0d9f7e 100%);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+                                <path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z" />
+                            </svg>
+                        </div>
+                        <div class="feature-tool-badge">Writing</div>
+                    </div>
+                    <h3 class="feature-tool-name">Grammarly</h3>
+                    <p class="feature-tool-category">AI Writing Assistant</p>
+                    <p class="feature-tool-desc">Advanced writing assistant that helps you write clear, mistake-free
+                        content with AI-powered suggestions.</p>
+                    <div class="feature-tool-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✅</span>
+                            <span>Grammar & spelling check</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🎨</span>
+                            <span>Tone detection</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📊</span>
+                            <span>Clarity improvements</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🔍</span>
+                            <span>Plagiarism detection</span>
+                        </div>
+                    </div>
+                    <div class="feature-tool-footer">
+                        <span class="feature-pricing">Free - $30/mo</span>
+                        <button class="btn-feature-try">Try Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="features-categories">
+                <h3 class="categories-title">Explore by Category</h3>
+                <div class="category-pills">
+                    <button class="category-pill active" data-category="all">All Tools</button>
+                    <button class="category-pill" data-category="writing">Writing & Content</button>
+                    <button class="category-pill" data-category="design">Design & Creative</button>
+                    <button class="category-pill" data-category="development">Development</button>
+                    <button class="category-pill" data-category="productivity">Productivity</button>
+                    <button class="category-pill" data-category="marketing">Marketing</button>
+                    <button class="category-pill" data-category="video">Video & Audio</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bundle Store Section -->
+    <section class="bundle-store-section">
+        <div class="section-container">
+            <h2 class="section-title">Bundle Packages</h2>
+            <p class="section-subtitle">Curated AI tool bundles for every need - Save up to 40%</p>
+
+            <div class="bundle-packages">
+                <div class="bundle-package">
+                    <div class="bundle-badge">Most Popular</div>
+                    <h3 class="bundle-package-title">Startup Pack</h3>
+                    <p class="bundle-package-desc">Everything you need to launch and grow your startup</p>
+                    <div class="bundle-price">
+                        <span class="price-original">$120/month</span>
+                        <span class="price-discounted">$72/month</span>
+                    </div>
+                    <ul class="bundle-features">
+                        <li>✓ GPT-4 Turbo - Writing & Coding</li>
+                        <li>✓ Notion AI - Project Management</li>
+                        <li>✓ Canva Pro - Design & Branding</li>
+                        <li>✓ Grammarly - Content Editing</li>
+                        <li>✓ Claude 3 - Data Analysis</li>
+                    </ul>
+                    <button class="btn-bundle-buy">Buy Bundle</button>
+                </div>
+
+                <div class="bundle-package featured">
+                    <div class="bundle-badge">Best Value</div>
+                    <h3 class="bundle-package-title">Creator Pack</h3>
+                    <p class="bundle-package-desc">Professional tools for content creators</p>
+                    <div class="bundle-price">
+                        <span class="price-original">$150/month</span>
+                        <span class="price-discounted">$90/month</span>
+                    </div>
+                    <ul class="bundle-features">
+                        <li>✓ Midjourney - AI Image Generation</li>
+                        <li>✓ Runway ML - Video Editing</li>
+                        <li>✓ ElevenLabs - Voice Synthesis</li>
+                        <li>✓ ChatGPT Plus - Content Writing</li>
+                        <li>✓ Descript - Audio Editing</li>
+                        <li>✓ Jasper AI - Marketing Copy</li>
+                    </ul>
+                    <button class="btn-bundle-buy">Buy Bundle</button>
+                </div>
+
+                <div class="bundle-package">
+                    <div class="bundle-badge">Enterprise</div>
+                    <h3 class="bundle-package-title">Business Pack</h3>
+                    <p class="bundle-package-desc">Complete solution for teams and enterprises</p>
+                    <div class="bundle-price">
+                        <span class="price-original">$300/month</span>
+                        <span class="price-discounted">$180/month</span>
+                    </div>
+                    <ul class="bundle-features">
+                        <li>✓ All Creator Pack Tools</li>
+                        <li>✓ Salesforce Einstein - CRM AI</li>
+                        <li>✓ Tableau - Data Visualization</li>
+                        <li>✓ GitHub Copilot - Code Assistant</li>
+                        <li>✓ Zapier - Automation</li>
+                        <li>✓ Priority Support</li>
+                    </ul>
+                    <button class="btn-bundle-buy">Buy Bundle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Hub Section -->
+    <section class="knowledge-hub-section">
+        <div class="section-container">
+            <h2 class="section-title">Knowledge Hub</h2>
+            <p class="section-subtitle">Resources, tutorials, and insights to master AI tools</p>
+
+            <div class="knowledge-categories">
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>API Documentation</h3>
+                    <p>Comprehensive guides for integrating AI tools</p>
+                    <a href="#" class="knowledge-link">Browse APIs →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3>Video Tutorials</h3>
+                    <p>Step-by-step guides from AI experts</p>
+                    <a href="#" class="knowledge-link">Watch Now →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z" />
+                        </svg>
+                    </div>
+                    <h3>Research Papers</h3>
+                    <p>Latest AI research and whitepapers</p>
+                    <a href="#" class="knowledge-link">Read Papers →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <h3>Newsletter</h3>
+                    <p>Weekly AI trends and tool updates</p>
+                    <a href="#" class="knowledge-link">Subscribe →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                            <polyline points="10 9 9 9 8 9" />
+                        </svg>
+                    </div>
+                    <h3>Blog & Articles</h3>
+                    <p>Expert insights and best practices</p>
+                    <a href="#" class="knowledge-link">Read Blog →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Community</h3>
+                    <p>Join discussions on Substack & Discord</p>
+                    <a href="#" class="knowledge-link">Join Community →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Connect (Community & Mentorship) -->
+    <section class="knowledge-connect-section" id="knowledge-connect">
+        <div class="section-container">
+            <h2 class="section-title">Connect (Community & Mentorship)</h2>
+            <p class="section-subtitle">Community, mentorship, and collaboration</p>
+
+            <div class="knowledge-categories">
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 15a2 2 0 0 1-2 2H8l-4 3V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Discussion Forums & Q&A</h3>
+                    <p>Ask questions, share insights, and learn from peers.</p>
+                    <a href="#" class="knowledge-link">Visit Forums →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm-7 9a7 7 0 0 1 14 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Expert sessions or mentorship</h3>
+                    <p>Book 1:1 sessions or join live expert AMAs.</p>
+                    <a href="#" class="knowledge-link">Find a Mentor →</a>
+                </div>
+
+                <div class="knowledge-category">
+                    <div class="knowledge-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 3l9 6-9 6-9-6 9-6zm-7 9l7 4.67L19 12v6l-7 4.67L5 18z"/>
+                        </svg>
+                    </div>
+                    <h3>Collaboration space for projects and ideas</h3>
+                    <p>Team up on projects, ideas, and community challenges.</p>
+                    <a href="#" class="knowledge-link">Start Collaborating →</a>
+                </div>
+            </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <h2 class="section-title">Trusted by Professionals Worldwide</h2>
+            <p class="section-subtitle">Join thousands of users who've transformed their workflow with AI</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number">50K+</h3>
+                    <p class="stat-label">Active Users</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">1,200+</h3>
+                    <p class="stat-label">AI Tools Listed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">95%</h3>
+                    <p class="stat-label">Satisfaction Rate</p>
+                </div>
+            </div>
+
+            <div class="testimonials-grid">
+               <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="Untitled design.png" alt="Startup Founder photo"
+                            class="testimonial-avatar"
+                            style="width:48px;height:48px;border-radius:50%;object-fit:cover;">
+                        <div>
+                            <h4 class="testimonial-name">Arjun karpathiya</h4>
+                            <p class="testimonial-role">Startup Founder</p>
+                        </div>
+                    </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="Untitled design.png" alt="Startup Founder photo"
+                            class="testimonial-avatar"
+                            style="width:48px;height:48px;border-radius:50%;object-fit:cover;">
+                        <div>
+                            <h4 class="testimonial-name">Arjun karpathiya</h4>
+                            <p class="testimonial-role">Startup Founder</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"The bundle recommendations are spot-on. We've increased productivity by
+                        40% while actually reducing our tool costs. Absolutely game-changing!"</p>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect width="24" height="24" rx="6" fill="#00D9FF" />
+                                <path d="M12 6L12 18M6 12L18 12" stroke="#000" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <span class="logo-text">TaskNext Add-on</span>
+                    </div>
+                    <p class="footer-desc">Your intelligent AI tool companion</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#">Tool Finder</a>
+                        <a href="#">Bundle Store</a>
+                        <a href="#">Playground</a>
+                        <a href="#">AI Assistant</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Contact</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">API</a>
+                        <a href="#">Support</a>
+                        <a href="#">Community</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TaskNext Add-on. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeSignIn">&times;</span>
+            <h2 class="modal-title">Welcome Back</h2>
+            <p class="modal-subtitle">Sign in to access your AI toolkit</p>
+
+            <form class="auth-form" id="signInForm">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn-auth-submit">Sign In</button>
+            </form>
+
+            <div class="auth-divider">
+                <span>OR</span>
+            </div>
+
+            <div class="social-auth">
+                <button class="btn-social google">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path fill="#4285F4"
+                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                        <path fill="#34A853"
+                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                        <path fill="#FBBC05"
+                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+                        <path fill="#EA4335"
+                            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                    </svg>
+                    Continue with Google
+                </button>
+                <button class="btn-social github">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                    Continue with GitHub
+                </button>
+                <button class="btn-social microsoft">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path fill="#f25022" d="M0 0h11.377v11.372H0z" />
+                        <path fill="#00a4ef" d="M12.623 0H24v11.372H12.623z" />
+                        <path fill="#7fba00" d="M0 12.623h11.377V24H0z" />
+                        <path fill="#ffb900" d="M12.623 12.623H24V24H12.623z" />
+                    </svg>
+                    Continue with Microsoft
+                </button>
+            </div>
+
+            <p class="auth-switch">Don't have an account? <a href="#" id="switchToSignUp">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signUpModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeSignUp">&times;</span>
+            <h2 class="modal-title">Create Account</h2>
+            <p class="modal-subtitle">Join TaskNext and discover AI tools</p>
+
+            <form class="auth-form" id="signUpForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a strong password" required>
+                </div>
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <input type="password" placeholder="Confirm your password" required>
+                </div>
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" required> I agree to the <a href="#">Terms</a> and <a href="#">Privacy
+                            Policy</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn-auth-submit">Create Account</button>
+            </form>
+
+            <div class="auth-divider">
+                <span>OR</span>
+            </div>
+
+            <div class="social-auth">
+                <button class="btn-social google">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path fill="#4285F4"
+                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                        <path fill="#34A853"
+                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                        <path fill="#FBBC05"
+                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+                        <path fill="#EA4335"
+                            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                    </svg>
+                    Sign up with Google
+                </button>
+                <button class="btn-social github">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                    Sign up with GitHub
+                </button>
+                <button class="btn-social microsoft">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path fill="#f25022" d="M0 0h11.377v11.372H0z" />
+                        <path fill="#00a4ef" d="M12.623 0H24v11.372H12.623z" />
+                        <path fill="#7fba00" d="M0 12.623h11.377V24H0z" />
+                        <path fill="#ffb900" d="M12.623 12.623H24V24H12.623z" />
+                    </svg>
+                    Sign up with Microsoft
+                </button>
+            </div>
+
+            <p class="auth-switch">Already have an account? <a href="#" id="switchToSignIn">Sign in</a></p>
+        </div>
+    </div>
+
+    <!-- AI Chat Assistant -->
+    <div id="aiChatWidget" class="ai-chat-widget">
+        <button class="chat-toggle" id="chatToggle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
+            </svg>
+        </button>
+
+        <div class="chat-window" id="chatWindow" style="display: none;">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">AI</div>
+                    <div>
+                        <h4>TaskNext AI Assistant</h4>
+                        <span class="chat-status">Online</span>
+                    </div>
+                </div>
+                <button class="chat-minimize" id="chatMinimize">−</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message bot">
+                    <div class="message-avatar">AI</div>
+                    <div class="message-content">
+                        <p>Hi! I'm your AI assistant. I can help you:</p>
+                        <ul>
+                            <li>Find the perfect AI tools for your needs</li>
+                            <li>Compare features and pricing</li>
+                            <li>Recommend tool bundles</li>
+                            <li>Answer questions about AI tools</li>
+                        </ul>
+                        <p>What can I help you with today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Ask me anything about AI tools...">
+                <button class="chat-send" id="chatSend">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tool Detail Modal -->
+    <div id="toolDetailModal" class="modal">
+        <div class="modal-content tool-detail-content">
+            <span class="modal-close" id="closeToolDetail">&times;</span>
+            <div class="tool-detail-header">
+                <div class="tool-detail-icon">AI</div>
+                <div>
+                    <h2 class="tool-detail-title" id="toolDetailTitle">GPT-4 Turbo</h2>
+                    <p class="tool-detail-category" id="toolDetailCategory">AI Language Model</p>
+                </div>
+                <div class="tool-detail-rating">
+                    <span class="rating-stars">★★★★★</span>
+                    <span class="rating-number">4.9</span>
+                </div>
+            </div>
+
+            <div class="tool-detail-body">
+                <div class="tool-detail-section">
+                    <h3>Pricing</h3>
+                    <div class="pricing-tiers">
+                        <div class="pricing-tier">
+                            <h4>Free</h4>
+                            <p class="tier-price">$0/month</p>
+                            <ul>
+                                <li>Limited access</li>
+                                <li>Standard response time</li>
+                                <li>Basic features</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-tier featured">
+                            <div class="tier-badge">Popular</div>
+                            <h4>Pro</h4>
+                            <p class="tier-price">$20/month</p>
+                            <ul>
+                                <li>Unlimited access</li>
+                                <li>Faster response time</li>
+                                <li>Advanced features</li>
+                                <li>Priority support</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-tier">
+                            <h4>Enterprise</h4>
+                            <p class="tier-price">Custom</p>
+                            <ul>
+                                <li>Everything in Pro</li>
+                                <li>Custom integrations</li>
+                                <li>Dedicated support</li>
+                                <li>SLA guarantee</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-detail-section">
+                    <h3>Key Features</h3>
+                    <ul class="feature-list">
+                        <li>✓ Advanced natural language understanding</li>
+                        <li>✓ Code generation and debugging</li>
+                        <li>✓ Multi-language support</li>
+                        <li>✓ Context-aware responses</li>
+                        <li>✓ API access for integration</li>
+                    </ul>
+                </div>
+
+                <div class="tool-detail-section">
+                    <h3>Pros & Cons</h3>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <h4>✓ Pros</h4>
+                            <ul>
+                                <li>Highly accurate responses</li>
+                                <li>Versatile use cases</li>
+                                <li>Regular updates</li>
+                                <li>Strong community support</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>✗ Cons</h4>
+                            <ul>
+                                <li>Can be expensive for heavy use</li>
+                                <li>Requires internet connection</li>
+                                <li>Learning curve for advanced features</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-detail-section">
+                    <h3>Compare with Similar Tools</h3>
+                    <div class="comparison-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>GPT-4 Turbo</th>
+                                    <th>Claude 3</th>
+                                    <th>Gemini Pro</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Price</td>
+                                    <td>$20/mo</td>
+                                    <td>$18/mo</td>
+                                    <td>$15/mo</td>
+                                </tr>
+                                <tr>
+                                    <td>Context Window</td>
+                                    <td>128K tokens</td>
+                                    <td>200K tokens</td>
+                                    <td>32K tokens</td>
+                                </tr>
+                                <tr>
+                                    <td>API Access</td>
+                                    <td>✓</td>
+                                    <td>✓</td>
+                                    <td>✓</td>
+                                </tr>
+                                <tr>
+                                    <td>Rating</td>
+                                    <td>4.9★</td>
+                                    <td>4.8★</td>
+                                    <td>4.7★</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tool-detail-footer">
+                <button class="btn-tool-action secondary">Add to Favorites</button>
+                <button class="btn-tool-action primary">Get Started</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="module" src="google-auth.module.js"></script>
+    
+    <!-- Jotform Agent Chatbot Launcher -->
+    <div id="jfAgentLauncher" style="position: fixed; right: 18px; bottom: 18px; z-index: 9999;">
+        <button id="jfAgentOpen" aria-label="Open Chatbot" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #00D9FF 0%, #00ffa3 100%); color: #000; border: none; border-radius: 999px; padding: 12px 16px; font-weight: 700; cursor: pointer; box-shadow: 0 10px 24px rgba(0,0,0,0.25);">
+            <img src="Untitled design.png" alt="Chatbot avatar" style="width:24px;height:24px;border-radius:50%;object-fit:cover;">
+            Chat
+        </button>
+    </div>
+    <div id="jfAgentOverlay" style="position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 9998; display: none;"></div>
+    <div id="jfAgentModal" role="dialog" aria-modal="true" aria-label="Jotform Agent" style="position: fixed; right: 18px; bottom: 78px; width: 420px; max-width: calc(100% - 36px); height: 70vh; max-height: 680px; background: #0b0d12; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; overflow: hidden; z-index: 10000; display: none; box-shadow: 0 20px 48px rgba(0,0,0,0.45);">
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: #0f1219; border-bottom: 1px solid rgba(255,255,255,0.06);">
+            <div style="display:flex; align-items:center; gap:8px; color:#e7ecf3; font-weight:700;">
+                <div style="width:24px;height:24px;border-radius:6px;background: linear-gradient(135deg,#00D9FF 0%,#00ffa3 100%);"></div>
+                <span>TaskNext Chatbot</span>
+            </div>
+            <button id="jfAgentClose" aria-label="Close Chatbot" style="background: transparent; border: 1px solid rgba(255,255,255,0.12); color: #e7ecf3; border-radius: 8px; padding: 6px 8px; cursor: pointer;">Close</button>
+        </div>
+        <iframe title="Jotform Agent" src="https://www.jotform.com/agent/019706b0724c723580964dcba0c0c756daf0" style="width: 100%; height: calc(100% - 44px); border: 0; background: #0b0d12;"></iframe>
+    </div>
+    <script>
+        (function(){
+            var openBtn = document.getElementById('jfAgentOpen');
+            var overlay = document.getElementById('jfAgentOverlay');
+            var modal = document.getElementById('jfAgentModal');
+            var closeBtn = document.getElementById('jfAgentClose');
+            if(!openBtn || !overlay || !modal || !closeBtn) return;
+            function openChat(){ overlay.style.display='block'; modal.style.display='block'; }
+            function closeChat(){ overlay.style.display='none'; modal.style.display='none'; }
+            openBtn.addEventListener('click', openChat);
+            closeBtn.addEventListener('click', closeChat);
+            overlay.addEventListener('click', closeChat);
+        })();
+    </script>
+</body>
+
+</html>

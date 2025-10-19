@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free AI Course - Learn AI in Hindi & English | TaskNext</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="ai-course.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none;">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect width="24" height="24" rx="6" fill="#00D9FF"/>
+                            <path d="M12 6L12 18M6 12L18 12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">TaskNext</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="tool-finder.html" class="nav-link">Tool Finder</a></li>
+                <li><a href="bundle-store.html" class="nav-link">Bundle Store</a></li>
+                <li><a href="playground.html" class="nav-link">Playground</a></li>
+                <li><a href="knowledge-hub.html" class="nav-link active">Knowledge Hub</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="signin.html" class="btn-signin">Sign In</a>
+                <a href="signup.html" class="btn-getstarted">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Hero -->
+    <section class="course-hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="course-hero-container">
+            <!-- Language Toggle -->
+            <div class="language-toggle">
+                <button class="lang-btn active" data-lang="en">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="12" r="10"/>
+                    </svg>
+                    English
+                </button>
+                <button class="lang-btn" data-lang="hi">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="12" r="10"/>
+                    </svg>
+                    हिंदी
+                </button>
+            </div>
+
+            <div class="breadcrumb">
+                <a href="knowledge-hub.html" data-translate="breadcrumb-hub">Knowledge Hub</a> 
+                <span>/</span> 
+                <span data-translate="breadcrumb-course">Free AI Course</span>
+            </div>
+            
+            <div class="free-badge" data-translate="free-badge">100% FREE</div>
+            
+            <h1 class="course-title">
+                <span data-translate="course-title">Complete Artificial Intelligence Course</span>
+                <span class="bilingual-subtitle" data-translate="bilingual">Available in Hindi & English</span>
+            </h1>
+            
+            <p class="course-subtitle" data-translate="course-subtitle">
+                Master AI from basics to advanced - Zero to Hero in 30 days. No prior experience needed!
+            </p>
+
+            <div class="course-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-content">
+                        <div class="stat-value">50,000+</div>
+                        <div class="stat-label" data-translate="stat-students">Students Enrolled</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-content">
+                        <div class="stat-value">4.9/5</div>
+                        <div class="stat-label" data-translate="stat-rating">Course Rating</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-content">
+                        <div class="stat-value">12 <span data-translate="stat-modules-text">Modules</span></div>
+                        <div class="stat-label" data-translate="stat-modules">Complete Modules</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-content">
+                        <div class="stat-value" data-translate="stat-certificate-value">Certificate</div>
+                        <div class="stat-label" data-translate="stat-certificate">On Completion</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-enroll" id="enrollBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                </svg>
+                <span data-translate="btn-enroll">Start Learning for FREE</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="course-content-section">
+        <div class="course-container">
+            <!-- Sidebar -->
+            <aside class="course-sidebar">
+                <div class="sidebar-sticky">
+                    <div class="course-progress-card">
+                        <h3 data-translate="progress-title">Your Progress</h3>
+                        <div class="progress-circle">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                                <circle class="progress-bar" cx="50" cy="50" r="45" id="progressCircle"/>
+                            </svg>
+                            <div class="progress-text">
+                                <span class="progress-value" id="progressValue">0</span>%
+                            </div>
+                        </div>
+                        <p class="progress-desc" data-translate="progress-desc">Start your journey today!</p>
+                        <button class="btn-continue" id="continueBtn" data-translate="btn-continue">Continue Learning</button>
+                    </div>
+
+                    <div class="course-features">
+                        <h4 data-translate="features-title">What You'll Get</h4>
+                        <ul class="features-list">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span data-translate="feature-1">12 Comprehensive Modules</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span data-translate="feature-2">60+ Video Lessons</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span data-translate="feature-3">Hands-on Projects</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span data-translate="feature-4">Quizzes & Assessments</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span data-translate="feature-5">Lifetime Access</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span data-translate="feature-6">Completion Certificate</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="course-main">
+                <!-- Course Overview -->
+                <div class="section-card">
+                    <h2 class="section-title" data-translate="overview-title">Course Overview</h2>
+                    <p class="section-text" data-translate="overview-text">
+                        This comprehensive AI course takes you from absolute beginner to advanced practitioner. 
+                        Learn AI concepts, tools, and real-world applications. Perfect for students, professionals, 
+                        and anyone curious about artificial intelligence.
+                    </p>
+                    
+                    <div class="info-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🎯</div>
+                            <div>
+                                <h4 data-translate="highlight-1-title">Beginner Friendly</h4>
+                                <p data-translate="highlight-1-desc">No coding or technical background required</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🌐</div>
+                            <div>
+                                <h4 data-translate="highlight-2-title">Bilingual Content</h4>
+                                <p data-translate="highlight-2-desc">Learn in your preferred language - Hindi or English</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">💼</div>
+                            <div>
+                                <h4 data-translate="highlight-3-title">Career Ready</h4>
+                                <p data-translate="highlight-3-desc">Build portfolio projects and get certified</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Curriculum -->
+                <div class="section-card">
+                    <h2 class="section-title" data-translate="curriculum-title">Course Curriculum</h2>
+                    <p class="section-desc" data-translate="curriculum-desc">
+                        12 modules covering everything from AI basics to advanced applications
+                    </p>
+
+                    <div class="curriculum-list" id="curriculumList">
+                        <!-- Modules will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Instructor Section -->
+                <div class="section-card">
+                    <h2 class="section-title" data-translate="instructor-title">Your Instructor</h2>
+                    <div class="instructor-card">
+                        <div class="instructor-avatar">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                            </svg>
+                        </div>
+                        <div class="instructor-info">
+                            <h3 class="instructor-name">TaskNext AI Team</h3>
+                            <p class="instructor-title" data-translate="instructor-subtitle">Expert AI Educators & Industry Professionals</p>
+                            <p class="instructor-bio" data-translate="instructor-bio">
+                                Our team of AI experts, data scientists, and industry professionals have trained 
+                                over 100,000 students worldwide. With combined experience of 50+ years in AI and 
+                                machine learning, we're committed to making AI education accessible to everyone.
+                            </p>
+                            <div class="instructor-stats">
+                                <div class="instructor-stat">
+                                    <strong>100K+</strong>
+                                    <span data-translate="instructor-stat-1">Students</span>
+                                </div>
+                                <div class="instructor-stat">
+                                    <strong>50+</strong>
+                                    <span data-translate="instructor-stat-2">Courses</span>
+                                </div>
+                                <div class="instructor-stat">
+                                    <strong>4.8</strong>
+                                    <span data-translate="instructor-stat-3">Avg Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Reviews -->
+                <div class="section-card">
+                    <h2 class="section-title" data-translate="reviews-title">Student Reviews</h2>
+                    <div class="reviews-grid" id="reviewsGrid">
+                        <!-- Reviews will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- FAQs -->
+                <div class="section-card">
+                    <h2 class="section-title" data-translate="faq-title">Frequently Asked Questions</h2>
+                    <div class="faq-list" id="faqList">
+                        <!-- FAQs will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- CTA Section -->
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h2 data-translate="cta-title">Ready to Start Your AI Journey?</h2>
+                        <p data-translate="cta-desc">Join 50,000+ students learning AI with TaskNext. Start today, it's completely FREE!</p>
+                        <button class="btn-cta" id="ctaEnrollBtn">
+                            <span data-translate="cta-btn">Enroll Now for FREE</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cta-features">
+                        <div class="cta-feature">✓ <span data-translate="cta-feature-1">Lifetime Access</span></div>
+                        <div class="cta-feature">✓ <span data-translate="cta-feature-2">Learn at Your Pace</span></div>
+                        <div class="cta-feature">✓ <span data-translate="cta-feature-3">Get Certified</span></div>
+                        <div class="cta-feature">✓ <span data-translate="cta-feature-4">No Hidden Costs</span></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Enrollment Modal -->
+    <div class="modal" id="enrollModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-icon">🎉</div>
+                <h2 data-translate="modal-title">Welcome to the Course!</h2>
+                <p data-translate="modal-desc">Sign in or create a free account to start learning and track your progress.</p>
+                <div class="modal-actions">
+                    <a href="signup.html" class="btn-modal primary" data-translate="modal-signup">Create Free Account</a>
+                    <a href="signin.html" class="btn-modal secondary" data-translate="modal-signin">Sign In</a>
+                </div>
+                <p class="modal-note" data-translate="modal-note">No credit card required • Cancel anytime</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="ai-course.js"></script>
+</body>
+</html>

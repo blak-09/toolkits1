@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundle Store - TaskNext Add-on</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="bundle-store.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect width="24" height="24" rx="6" fill="#00D9FF"/>
+                        <path d="M12 6L12 18M6 12L18 12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">TaskNext Add-on</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="tool-finder.html" class="nav-link">Tool Finder</a></li>
+                <li><a href="bundle-store.html" class="nav-link active">Bundle Store</a></li>
+                <li><a href="playground.html" class="nav-link">Playground</a></li>
+                <li><a href="knowledge-hub.html" class="nav-link">Knowledge Hub</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="signin.html" class="btn-signin">Sign In</a>
+                <a href="signup.html" class="btn-getstarted">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bundle Store Hero -->
+    <section class="bundle-hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="bundle-hero-container">
+            <h1 class="bundle-hero-title">
+                AI Tool <span class="highlight">Bundle Packages</span>
+            </h1>
+            <p class="bundle-hero-subtitle">
+                Save up to 40% with curated AI tool bundles designed for every need
+            </p>
+            
+            <!-- Savings Banner -->
+            <div class="savings-banner">
+                <div class="savings-item">
+                    <span class="savings-icon">💰</span>
+                    <div>
+                        <div class="savings-value">Save up to 40%</div>
+                        <div class="savings-label">On bundle packages</div>
+                    </div>
+                </div>
+                <div class="savings-item">
+                    <span class="savings-icon">🎁</span>
+                    <div>
+                        <div class="savings-value">500+ Tools</div>
+                        <div class="savings-label">Access to premium tools</div>
+                    </div>
+                </div>
+                <div class="savings-item">
+                    <span class="savings-icon">⚡</span>
+                    <div>
+                        <div class="savings-value">Instant Access</div>
+                        <div class="savings-label">Start using immediately</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bundle Packages Section -->
+    <section class="bundles-section">
+        <div class="bundles-container">
+            <div class="section-header">
+                <h2 class="section-title">Choose Your Perfect Bundle</h2>
+                <p class="section-subtitle">All bundles include priority support and regular updates</p>
+            </div>
+
+            <!-- Billing Toggle -->
+            <div class="billing-toggle">
+                <span class="billing-label">Monthly</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="toggle-slider"></span>
+                </label>
+                <span class="billing-label">Annual <span class="save-badge">Save 20%</span></span>
+            </div>
+
+            <!-- Bundle Cards Grid -->
+            <div class="bundle-cards-grid" id="bundleCardsGrid">
+                <!-- Bundles will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TaskNext Add-on</h3>
+                    <p>Navigate AI with Confidence</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 TaskNext Add-on. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="bundle-store.js"></script>
+</body>
+</html>
